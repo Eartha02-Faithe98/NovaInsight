@@ -1,0 +1,35 @@
+# Python 虛擬環境
+venv/
+.venv/
+env/
+
+# Python 快取
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 資料庫檔案（本機資料，不上傳）
+*.db
+*.sqlite
+*.sqlite3
+
+# 環境變數（含敏感資訊）
+.env
+.env.*
+
+# 作業系統產生的檔案
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / 編輯器設定
+.vscode/
+.idea/
+*.suo
+*.user
+
+# 打包輸出
+dist/
+build/
+*.egg-info/
